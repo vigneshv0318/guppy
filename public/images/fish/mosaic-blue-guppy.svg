@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#041421"/>
+  <circle cx="640" cy="120" r="140" fill="#5ee7ff" opacity="0.18"/>
+  <ellipse cx="320" cy="288" rx="150" ry="86" fill="#6ee7ff"/>
+  <path d="M468 288c72-82 141-120 212-126-34 46-48 88-48 126s14 80 48 126c-71-6-140-44-212-126Z" fill="#60a5fa"/>
+  <circle cx="214" cy="282" r="26" fill="#e0fbff"/>
+  <circle cx="231" cy="274" r="8" fill="#0f172a"/>
+  <text x="48" y="70" fill="#bdf8ff" font-family="Arial, sans-serif" font-size="34" font-weight="700">Mosaic Blue Guppy</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#08152d"/>
+  <circle cx="640" cy="120" r="140" fill="#22d3ee" opacity="0.18"/>
+  <ellipse cx="320" cy="288" rx="145" ry="84" fill="#67e8f9"/>
+  <path d="M468 288c84-89 162-130 230-136-38 52-53 98-53 136s15 84 53 136c-68-6-146-47-230-136Z" fill="#c084fc"/>
+  <circle cx="214" cy="282" r="26" fill="#ecfeff"/>
+  <circle cx="231" cy="274" r="8" fill="#0f172a"/>
+  <text x="48" y="70" fill="#c7fbff" font-family="Arial, sans-serif" font-size="34" font-weight="700">Neon Tail Guppy</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#221408"/>
+  <circle cx="650" cy="120" r="140" fill="#fbbf24" opacity="0.2"/>
+  <ellipse cx="320" cy="288" rx="148" ry="86" fill="#fde68a"/>
+  <path d="M468 288c72-82 141-120 212-126-34 46-48 88-48 126s14 80 48 126c-71-6-140-44-212-126Z" fill="#f59e0b"/>
+  <circle cx="214" cy="282" r="26" fill="#fff7d1"/>
+  <circle cx="231" cy="274" r="8" fill="#0f172a"/>
+  <text x="48" y="70" fill="#fff3c4" font-family="Arial, sans-serif" font-size="34" font-weight="700">Golden Molly Community Pack</text>
+</svg>

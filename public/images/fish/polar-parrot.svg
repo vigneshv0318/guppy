@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#081827"/>
+  <circle cx="650" cy="120" r="140" fill="#bae6fd" opacity="0.18"/>
+  <ellipse cx="340" cy="288" rx="162" ry="112" fill="#e2e8f0"/>
+  <path d="M472 288c58-74 128-108 206-106-32 35-53 70-53 106s21 71 53 106c-78 2-148-32-206-106Z" fill="#93c5fd"/>
+  <circle cx="248" cy="270" r="10" fill="#0f172a"/>
+  <text x="48" y="70" fill="#ecfeff" font-family="Arial, sans-serif" font-size="34" font-weight="700">Polar Parrot Frost Fin</text>
+</svg>
