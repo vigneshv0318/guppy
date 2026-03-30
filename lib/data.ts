@@ -30,6 +30,32 @@ type ProductFormInput = {
   file?: File | null;
 };
 
+function stripUndefinedDeep<T>(value: T): T {
+  if (Array.isArray(value)) {
+    return value
+      .map((item) => stripUndefinedDeep(item))
+      .filter((item) => item !== undefined) as T;
+  }
+
+  if (value && typeof value === "object") {
+    const nextObject = Object.entries(value as Record<string, unknown>).reduce<Record<string, unknown>>(
+      (accumulator, [key, entryValue]) => {
+        if (entryValue === undefined) {
+          return accumulator;
+        }
+
+        accumulator[key] = stripUndefinedDeep(entryValue);
+        return accumulator;
+      },
+      {}
+    );
+
+    return nextObject as T;
+  }
+
+  return value;
+}
+
 function sanitizeImageUrl(value?: string) {
   const trimmed = value?.trim();
 
@@ -176,10 +202,10 @@ export async function upsertUserProfile(user: User): Promise<UserProfile> {
 
   await setDoc(
     doc(db, "users", user.uid),
-    {
+    stripUndefinedDeep({
       ...profile,
       updatedAt: new Date().toISOString(),
-    },
+    }),
     { merge: true }
   );
 
@@ -203,11 +229,11 @@ export async function saveUserCart(userId: string, items: CartItem[]) {
 
   await setDoc(
     doc(db, "cart", userId),
-    {
+    stripUndefinedDeep({
       userId,
       items,
       updatedAt: new Date().toISOString(),
-    },
+    }),
     { merge: true }
   );
 }
@@ -226,7 +252,7 @@ export async function saveOrder(order: Order) {
     return order;
   }
 
-  await setDoc(doc(db, "orders", order.id), order, { merge: true });
+  await setDoc(doc(db, "orders", order.id), stripUndefinedDeep(order), { merge: true });
   return order;
 }
 
